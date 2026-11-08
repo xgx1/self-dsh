@@ -23,6 +23,7 @@ DSH 的技能过滤是白名单制（`packages/skill/skill-filter/src/filter.ts`
 |---|---|---|
 | UE | 目录树里有 `*.uproject` | 项目层写 `unreal-*` `ue-*` `ue5-*` + 9 个无前缀：`create-editor-plugin` `create-toolset` `plugin-documenter` `read-uasset` `graphics-debug` `renderdoc-gpu-debug` |
 | .NET | `*.sln` / `*.csproj` | 项目层写 Blazor/MAUI/Web 27 枚 + rider 三件套（`debugging-code` `refactoring-code` `finding-tests`）。构建/MSBuild 18、测试与质量 25、技能开发 4、杂项 4 已在个人层，并集覆盖，**不要重复列举** |
+| JS/TS | `tsconfig.json` / `package.json`（React/Vue/Vite/Next 等前端，或纯 Node 工具链；非 REA/UE/.NET 仓库） | 落点项目层。**现状（2026-11-08 核实）**：JS/TS 域技能已全部在个人层——`migrate-to-shoehorn` `setup-ts-deep-modules` `setup-pre-commit` `ui-styling` `ui-ux-pro-max` `design-system` `design` `slides` `json-canvas` `dsh-plugin-development` `dsh-extension-dev` `installing-dsh-extensions` `win-headless-edge-browser-check`——普通 JS/TS 工作区**不用再写项目层**；只有个人层没有的新 JS/TS 专属技能才写进去 |
 | REA | REA 仓库（`package.json` + `src/native` + `server.json`） | `<rea>/.dsh/skill-filter.yaml` 写 5 枚：`open-apk` `rea-changelog-update` `rea-tool-design` `reverse-engineer-anything` `wakaru` |
 | 本机运维 | 无代码判据，按技能归属 | `ps-tool` 层：`modelscope-daily`；`System` 层：`fcitx-voice-input` `obs-studio-locale-cwd-fix` `local-git-archive-server` `win-install-vs2022-ue` |
 | Blender | `dsh-skill-blender-modeling` 仓库 | 该项目层写 `blender-modeling` |
