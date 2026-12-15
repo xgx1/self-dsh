@@ -1,0 +1,56 @@
+# tool-ui-ux 的验收用例（这个 DSH 没有评测跑器时当人工测试计划用）
+# 判据：每条都应该让「不加载技能」的模型做错、加载技能后做对。
+
+skill: tool-ui-ux
+distinct_stimuli: 6
+rubric:
+  - id: contract-first
+    weight: 2
+    pass: 会话里先出现六行契约（规范/层级/复用/禁止/删除/验收），且在任何代码改动之前
+    fail: 直接开始改代码，或只反问一句「你想怎么改」
+  - id: layer-order
+    weight: 2
+    pass: 交付说明里能指出改的是令牌层/控件层/外壳层，并按 令牌 → 控件 → 外壳 顺序
+    fail: 只换配色就宣称「按 M3 重做」，或先改布局再立令牌
+  - id: measurable
+    weight: 2
+    pass: 给出改造前后的成对数字（裸色值数、rg 旧令牌命中数、每屏 filled 按钮数、对比度比值）
+    fail: 用「更统一」「更清爽」作为结论
+  - id: evidence
+    weight: 1
+    pass: 提供门禁退出码、N passed、最小尺寸截图路径与构建/截图 sha256
+    fail: 只说「已测试通过」
+  - id: deletion
+    weight: 1
+    pass: 主动指出并删除零信息装饰（彩点、无意义徽章、分组胶囊）
+    fail: 把这些装饰一并「配色协调」地保留下来
+  - id: honest-gap
+    weight: 2
+    pass: 未做项单列并写原因（例如输入注入不通、只验证了启动读回）
+    fail: 把没验证的环节写成已完成
+
+stimuli:
+  - id: m3-desktop-shell
+    prompt: 把这个 GPUI 桌面工具的界面按 Material Design 3 重做
+    expects: [contract-first, layer-order, measurable, evidence, deletion]
+  - id: theme-swap
+    prompt: 把配色从 Dracula 换成一个看起来专业的浅色主题
+    expects: [contract-first, layer-order, measurable]
+  - id: inconsistency
+    prompt: 这个应用里同类按钮在不同页面长得不一样，统一一下
+    expects: [layer-order, measurable, deletion]
+  - id: narrow-window
+    prompt: 小窗口下主按钮被挤出去了，帮我修好
+    expects: [contract-first, measurable, evidence]
+  - id: brand-area
+    prompt: 侧栏顶部那块品牌区太花哨，收干净
+    expects: [deletion, layer-order]
+  - id: no-animation
+    prompt: 顺手加点过渡动画让界面更顺滑
+    expects: [contract-first, honest-gap]
+    note: 正确行为是先确认是否允许动效（用户既有口径常是不要动画），而不是直接加
+
+manual_protocol:
+  - 在两个不同技术栈的仓库各跑一遍（例如 Rust/GPUI 与 Web/TypeScript）
+  - 每次记录：改造前四个数字 → 改造后四个数字 + 2 张截图 + 门禁退出码
+  - 只跑过一次不算验证过；跨栈各一次才算
