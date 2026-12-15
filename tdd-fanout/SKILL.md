@@ -1,6 +1,6 @@
 ---
 name: tdd-fanout
-description: 测试入口扇出——任何写测试/改测试/跑测试/TDD/测试验收任务，先把所有测试类技能全部加载再动手（tdd、test-driven-development、tdd-write-feature、run-tests、code-testing-agent、writing-mstest-tests、verification-before-completion、test-anti-patterns、test-gap-analysis），不要只挑一枚。触发词：写测试、跑测试、TDD、测试入口、全部测试技能、测试全加载。
+description: 测试入口扇出——任何写测试/改测试/跑测试/TDD/测试验收任务，先把所有测试类技能全部加载再动手（tdd、test-driven-development、run-tests、code-testing-agent、writing-mstest-tests、verification-before-completion、test-anti-patterns、test-gap-analysis），不要只挑一枚。触发词：写测试、跑测试、TDD、测试入口、全部测试技能、测试全加载。
 ---
 
 # 测试入口扇出
@@ -9,9 +9,8 @@ description: 测试入口扇出——任何写测试/改测试/跑测试/TDD/测
 
 | 入口 | 管什么 |
 |---|---|
-| `tdd` | 红-绿-重构总流程 |
+| `tdd` | **单一入口**：红-绿-重构总流程 + 测试写在哪/反模式；模式 B（跑全部测试、清理过时用例）见其 `references/write-feature.md` |
 | `test-driven-development` | 先写测试再写实现的原则 |
-| `tdd-write-feature` | 本机 TDD 全流程（编写 + 验证双模式） |
 | `run-tests` | `dotnet test` 的精确命令与旗标 |
 | `code-testing-agent` | 批量生成/脚手架测试工程 |
 | `writing-mstest-tests` | MSTest 断言写法 |

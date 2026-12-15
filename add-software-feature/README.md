@@ -25,7 +25,7 @@
 | 初始化 | `init-feature-dev` |
 | 功能文档 ⏸️ | `writing-functional-docs` + `dev-docs` |
 | 制定计划 ⏸️ | `make-feature-plan` |
-| TDD 编写 | `tdd-write-feature` |
+| TDD 编写 | `tdd`（references/write-feature.md） |
 | 执行 | `execute-feature-plan` |
 | 编译 | `compile-feature` |
 | TDD 测试 / 再次测试 | `tdd-test-feature` |

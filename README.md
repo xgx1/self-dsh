@@ -36,7 +36,6 @@ DSH 技能分组仓：**self-dsh**
 - `summarize-feature-work`
 - `tdd-test-feature`
 - `tdd-fanout`
-- `tdd-write-feature`
 - `unreal-editor-mcp-ops`
 - `update-manual-test-doc`
 - `write-feature-docs`
@@ -44,3 +43,7 @@ DSH 技能分组仓：**self-dsh**
 - `writing-functional-docs`
 
 由 `dsh-extensions/install-skill.sh` 软链进 `~/.dsh/skills/`。
+## 2026-12-16 合并
+
+- `tdd-write-feature` 已并入 `mattpocock-skills/skills/engineering/tdd/references/write-feature.md`；
+  本组教程入口改为 `tdd`（正文）与 `tdd-fanout`（扇出路由）。

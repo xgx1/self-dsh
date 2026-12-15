@@ -2,7 +2,7 @@
 
 > 先写失败测试、再写最小实现、最后重构——新代码全程由测试驱动，收尾清掉冗余用例。
 
-**技能名**：`tdd-write-feature` · 目录内只有 `SKILL.md`
+**状态（2026-12-16）**：已并入 `tdd`（`mattpocock-skills/skills/engineering/tdd/references/write-feature.md`），本目录保留为来源记录，运行时不再单独安装（`skills.disabled` 有 `skill:tdd-write-feature`）。**技能名**：原名 `tdd-write-feature`
 
 ## 什么时候用
 

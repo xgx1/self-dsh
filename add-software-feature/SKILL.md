@@ -53,7 +53,7 @@ description: Add software feature / "add X feature" "implement Y" "create Z modu
 
 **入口:** 计划确认。
 
-**执行:** 加载 `tdd-write-feature` — 红-绿-重构循环 + 清理过时测试。
+**执行:** 加载 `tdd` 并按其 `references/write-feature.md` 走红-绿-重构 + 清理过时测试。
 
 **出口:** 测试先行，代码通过测试。
 
@@ -207,7 +207,7 @@ description: Add software feature / "add X feature" "implement Y" "create Z modu
 | 初始化 | `init-feature-dev` | 无 |
 | 功能文档 | `writing-functional-docs` + `dev-docs` | ⏸️ 审核 |
 | 制定计划 | `make-feature-plan` | ⏸️ 审核 |
-| TDD编写 | `tdd-write-feature` | 无 |
+| TDD编写 | `tdd`（references/write-feature.md） | 无 |
 | 执行 | `execute-feature-plan` | 无 |
 | 编译 | `compile-feature` | 无 |
 | TDD测试 | `tdd-test-feature` | 无 |
@@ -230,7 +230,7 @@ description: Add software feature / "add X feature" "implement Y" "create Z modu
 |--------|----------|----------|
 | `init-feature-dev` | 阶段 1 | 初始化开发环境 |
 | `make-feature-plan` | 阶段 3 | 制定实现计划 |
-| `tdd-write-feature` | 阶段 4 | TDD 编写代码 |
+| `tdd` | 阶段 4 | TDD 编写代码（references/write-feature.md） |
 | `execute-feature-plan` | 阶段 5 | 并行执行计划 |
 | `compile-feature` | 阶段 6 | 编译项目 |
 | `tdd-test-feature` | 阶段 7, 10 | 运行测试+清理 |
