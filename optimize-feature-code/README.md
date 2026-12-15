@@ -12,7 +12,7 @@
 
 ## 怎么用
 
-本技能**没有 shell 命令**，它是一段技能编排：按顺序加载并执行下面三个技能。
+本技能**没有 shell 命令**，它是一段技能编排：按顺序执行下面三个阶段（三个都在 `ponytail` 这一个技能里，2026-12-16 起单入口）。
 
 ### Step 1：极简化 —— 加载 `ponytail`
 
@@ -22,11 +22,11 @@
 - 用标准库替代自定义实现
 - 遵循 YAGNI 原则
 
-### Step 2：收集技术债务 —— 加载 `ponytail-debt`
+### Step 2：收集技术债务 —— 读 `ponytail` 的 `references/debt.md`
 
-收集代码里所有 `ponytail:` 注释，生成技术债务清单。
+收集代码里所有 `shortcut:`（旧代码可能是 `ponytail:`）注释，生成技术债务清单。
 
-### Step 3：过度工程复审 —— 加载 `ponytail-review`
+### Step 3：过度工程复审 —— 读 `ponytail` 的 `references/review.md`
 
 对优化后的代码做专门审查，找出遗漏的过度工程。
 
@@ -36,9 +36,9 @@
 
 ## 前置条件
 
-- 三个被编排的技能可用：`ponytail`、`ponytail-debt`、`ponytail-review`
+- 只需 `ponytail` 一个技能可用（`references/debt.md` 与 `references/review.md` 在它目录里）；旧的独立条目 `ponytail-debt` / `ponytail-review` 已于 2026-12-16 合并停用。
 
 ## 注意事项 / 已知坑
 
-- SKILL.md 只有阶段编排与各阶段职责，**每一步的具体做法以被加载的技能为准**（详细步骤见 `SKILL.md` 与这三个被引用的技能）。
+- SKILL.md 只有阶段编排与各阶段职责，**每一步的具体做法以被引用文件为准**（详细步骤见 `ponytail` 的 `references/`）。
 - 三个阶段是有序的：先动手简化、再记录遗留、最后复审，不要跳过 Step 2 直接出结论——否则 `ponytail:` 留下的刻意简化会失去追踪。

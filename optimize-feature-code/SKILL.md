@@ -1,6 +1,6 @@
 ---
 name: optimize-feature-code
-description: 'Optimize code for minimalism / remove over-engineering. Triggers: "优化代码", "极简化", "ponytail优化". Runs ponytail → ponytail-debt → ponytail-review.'
+description: 'Optimize code for minimalism / remove over-engineering. Triggers: "优化代码", "极简化", "ponytail优化". Runs ponytail（极简化）→ ponytail/references/debt.md → ponytail/references/review.md.'
 ---
 
 # Optimize Feature Code
@@ -16,10 +16,10 @@ description: 'Optimize code for minimalism / remove over-engineering. Triggers: 
 - 遵循 YAGNI 原则
 
 ### Step 2: 收集技术债务
-加载 `ponytail-debt` — 收集所有 `ponytail:` 注释生成技术债务清单。
+读 `ponytail` 的 `references/debt.md` — 收集所有 `shortcut:`（旧代码可能是 `ponytail:`）注释生成技术债务清单。
 
 ### Step 3: 过度工程审查
-加载 `ponytail-review` — 对优化后的代码进行专门审查，找出遗漏的过度工程。
+读 `ponytail` 的 `references/review.md` — 对优化后的代码做专门审查，找出遗漏的过度工程。
 
 ## 出口
 代码最简、技术债务已记录并可见。

@@ -103,7 +103,7 @@ description: Add software feature / "add X feature" "implement Y" "create Z modu
 
 **入口:** 代码审查完成。
 
-**执行:** 加载 `optimize-feature-code` — ponytail → ponytail-debt → ponytail-review。
+**执行:** 加载 `optimize-feature-code` — ponytail → ponytail 的 `references/debt.md` → `references/review.md`。
 
 **出口:** 代码最简、技术债务已记录。
 
