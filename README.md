@@ -52,6 +52,7 @@ DSH 技能分组仓：**self-dsh**
 - `speak-human`
 - `summarize-feature-work`
 - `tdd-fanout`
+- `token-generous`
 - `tool-ui-ux`
 - `unreal-editor-mcp-ops`
 - `write-feature-docs`
