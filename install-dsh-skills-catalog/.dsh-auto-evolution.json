@@ -1,0 +1,23 @@
+{
+  "generatedBy": "dsh-auto-evolution",
+  "name": "install-dsh-skills-catalog",
+  "requestedName": "install-dsh-skills-catalog",
+  "description": "把上游技能目录批量纳管到 ~/.dsh/skills 的标准流程：先同步上游、dry-run 预检、增量安装、复验与断链检查。",
+  "scope": "generic",
+  "projectPath": null,
+  "fallback": null,
+  "line": "memory",
+  "source": "peer/github.com-xgx1-myai-workspace/memories/skills/install-skill.sh.md",
+  "hash": "9a55e691201429f9cb6af6638c57a97ce5692a4a923090c690f20cefd25efa31",
+  "quality": 95,
+  "qualityNotes": [
+    "body-good",
+    "has-scenario",
+    "has-steps",
+    "has-checks",
+    "desc-ok",
+    "name-kebab"
+  ],
+  "createdAt": "2026-12-21T14:02:50.094Z",
+  "publishedAt": "2026-12-21T14:02:50.154Z"
+}

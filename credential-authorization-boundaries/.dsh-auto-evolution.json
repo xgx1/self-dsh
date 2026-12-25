@@ -1,0 +1,23 @@
+{
+  "generatedBy": "dsh-auto-evolution",
+  "name": "credential-authorization-boundaries",
+  "requestedName": "credential-authorization-boundaries",
+  "description": "账号凭据、密码库与对外发送场景下的授权边界与安全操作规范：先自查再索取、凭据不外泄、验证交本人、发送须审核与回读。",
+  "scope": "generic",
+  "projectPath": null,
+  "fallback": null,
+  "line": "memory",
+  "source": "user/memories/preferences/赵世宇/凭据与操作授权边界.md",
+  "hash": "d9fa5bd3fba4f2ef3ad26ec55015f5780f4a36c27a963cf8c67807599edc7543",
+  "quality": 95,
+  "qualityNotes": [
+    "body-good",
+    "has-scenario",
+    "has-steps",
+    "has-checks",
+    "desc-ok",
+    "name-kebab"
+  ],
+  "createdAt": "2026-12-16T14:01:26.891Z",
+  "publishedAt": "2026-12-16T14:01:27.960Z"
+}

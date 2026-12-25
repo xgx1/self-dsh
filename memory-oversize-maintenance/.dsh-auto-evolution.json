@@ -1,0 +1,23 @@
+{
+  "generatedBy": "dsh-auto-evolution",
+  "name": "memory-oversize-maintenance",
+  "requestedName": "memory-oversize-maintenance",
+  "description": "当 preferences/entities 记忆文件超过可读性目标（>1000 token）时，按维度拆分并保证每条事实不丢失的操作流程。",
+  "scope": "generic",
+  "projectPath": null,
+  "fallback": null,
+  "line": "memory",
+  "source": "peer/github.com-xgx1-myai-workspace/memories/skills/memory_oversize_maintenance.md",
+  "hash": "9d5b56ba823e8ef727f9409636a4c913a572d70d5fb515d2029ec952193f6b98",
+  "quality": 95,
+  "qualityNotes": [
+    "body-good",
+    "has-scenario",
+    "has-steps",
+    "has-checks",
+    "desc-ok",
+    "name-kebab"
+  ],
+  "createdAt": "2026-12-16T14:01:27.245Z",
+  "publishedAt": "2026-12-16T14:01:27.970Z"
+}

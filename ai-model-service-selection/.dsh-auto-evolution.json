@@ -1,0 +1,22 @@
+{
+  "generatedBy": "dsh-auto-evolution",
+  "name": "ai-model-service-selection",
+  "requestedName": "ai-model-service-selection",
+  "description": "接入 AI 模型/服务商时的选型、规格核实、路由分档、比价口径与子代理委派规则",
+  "scope": "generic",
+  "projectPath": null,
+  "fallback": null,
+  "line": "memory",
+  "source": "user/memories/preferences/赵世宇/AI 模型与服务选型.md",
+  "hash": "ac7d6d00966ac406e0f75a2c7f9a41f37cebe40e5b793dd84032f09e5c6faf9e",
+  "quality": 85,
+  "qualityNotes": [
+    "body-good",
+    "has-scenario",
+    "has-checks",
+    "desc-ok",
+    "name-kebab"
+  ],
+  "createdAt": "2026-12-21T14:02:49.973Z",
+  "publishedAt": "2026-12-21T14:02:50.158Z"
+}

@@ -1,0 +1,23 @@
+{
+  "generatedBy": "dsh-auto-evolution",
+  "name": "identity-profile-maintenance",
+  "requestedName": "identity-profile-maintenance",
+  "description": "身份与配置文件的维护、重构及优化标准流程，旨在防止文件超限与信息冗余。",
+  "scope": "generic",
+  "projectPath": null,
+  "fallback": null,
+  "line": "memory",
+  "source": "user/memories/preferences/赵世宇/identity_profile_maintenance.md",
+  "hash": "78e35a94b28f17be8329c1d2fe8fe15361b3a98f600c899651e7c8dbf9e7b48b",
+  "quality": 95,
+  "qualityNotes": [
+    "body-good",
+    "has-scenario",
+    "has-steps",
+    "has-checks",
+    "desc-ok",
+    "name-kebab"
+  ],
+  "createdAt": "2026-12-19T18:10:37.697Z",
+  "publishedAt": "2026-12-19T18:10:37.800Z"
+}

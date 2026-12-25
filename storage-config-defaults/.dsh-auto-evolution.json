@@ -1,0 +1,23 @@
+{
+  "generatedBy": "dsh-auto-evolution",
+  "name": "storage-config-defaults",
+  "requestedName": "storage-config-defaults",
+  "description": "新项目默认选型与交付规范：数据用 Turso，配置用 TOML（禁 YAML/JSON 配置），功能同步提供 CLI 结构化输出。",
+  "scope": "generic",
+  "projectPath": null,
+  "fallback": null,
+  "line": "memory",
+  "source": "user/memories/preferences/赵世宇/数据与配置存储选型.md",
+  "hash": "41fd86bb5f56b646d0b74c42e4e527d8d3b8eccdf05c956173ea2ea2bab126b9",
+  "quality": 95,
+  "qualityNotes": [
+    "body-good",
+    "has-scenario",
+    "has-steps",
+    "has-checks",
+    "desc-ok",
+    "name-kebab"
+  ],
+  "createdAt": "2026-12-22T14:01:07.506Z",
+  "publishedAt": "2026-12-22T14:01:07.567Z"
+}
